@@ -8,6 +8,8 @@ I have 10+ years of experience building web interfaces and 5+ years working with
 
 [View my portfolio](https://saransh1510.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/saranshdevsingh/)
 
+**Email** [saranshdevsingh@gmail.com](mailto:saranshdevsingh@gmail.com) · **Mobile** [+971 588556476](tel:+971588556476)
+
 ## What I work with
 
 - **Frontend** — React, Next.js, TypeScript, JavaScript, Redux Toolkit, XState, Tailwind CSS, Material UI
