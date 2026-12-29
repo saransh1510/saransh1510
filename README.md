@@ -17,6 +17,48 @@ I have 10+ years of experience building web interfaces and 5+ years working with
 - **Quality & performance** — Jest, unit testing, accessibility, web performance, code review
 - **Build & delivery** — Git, Vite, Webpack, Jenkins, CI/CD, Docker, AWS
 
+## Major projects
+
+### Emirates NBD — Online banking product journeys
+
+**2024 – Present** · ValueLabs Consulting · On-site · Dubai, UAE
+
+I build the screens customers use to apply for banking products online. I led delivery of a credit card application, using React and TypeScript for the interface and Redux and XState to manage application data and the steps customers move through.
+
+*React · TypeScript · Redux · XState*
+
+### DaMENSCH — Men’s clothing e-commerce
+
+**2023 – 2024** · TO THE NEW Pvt. Ltd. · Offshore
+
+I built reusable storefront components for a men’s clothing retailer. I also developed Node.js services and connected the React storefront to product data through GraphQL and REST APIs.
+
+*React · TypeScript · Node.js · GraphQL · MongoDB*
+
+### Hyke — Axiom Telecom admin portal
+
+**2019 – 2023** · TO THE NEW Pvt. Ltd. · Offshore
+
+I built dashboards and admin screens for Hyke’s B2B retail distribution platform. I used XState to manage multi-step workflows and optimized GraphQL queries to improve dashboard performance.
+
+*React · TypeScript · XState · GraphQL*
+
+### Tekion — Automation portal
+
+**2018 – 2019** · Vinove Software and Services Pvt. Ltd. · On-site · Bangalore, India
+
+I developed automation and project management features for Tekion, an automotive software company. As module lead, I coordinated frontend and backend changes, worked with the team to clarify requirements and monitored deployments.
+
+*Module leadership · Full-stack development · Release monitoring*
+
+### Doqumi — Document formatting platform
+
+**2017 – 2018** · Deligence Technologies Pvt. Ltd. · Offshore
+
+I built reusable React components for a web application that formats documents. I used Redux to manage shared state and worked with designers to keep the interface consistent across browsers and screen sizes.
+
+*React · Redux · JavaScript · HTML · CSS*
+
 ## Professional experience
 
 ### ValueLabs Consulting · Jul 2024 – Present
