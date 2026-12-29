@@ -4,7 +4,7 @@
 
 **Senior Software Engineer · Dubai, UAE**
 
-I have 10+ years of experience building web interfaces and 5+ years working with Node.js. At ValueLabs Consulting, I build banking applications for Emirates NBD. My earlier work includes storefronts, retail dashboards and automation tools.
+I have 10+ years of experience building web interfaces and 5+ years working with Node.js. At ValueLabs Consulting, I build banking applications for Emirates NBD. I’ve also built e-commerce storefronts and led a full-stack module, from development through deployment.
 
 [View my portfolio](https://saransh1510.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/saranshdevsingh/)
 
@@ -15,7 +15,7 @@ I have 10+ years of experience building web interfaces and 5+ years working with
 - **Quality & performance** — Jest, unit testing, accessibility, web performance, code review
 - **Build & delivery** — Git, Vite, Webpack, Jenkins, CI/CD, Docker, AWS
 
-## Selected experience
+## Professional experience
 
 ### ValueLabs Consulting · Jul 2024 – Present
 
@@ -23,29 +23,39 @@ I have 10+ years of experience building web interfaces and 5+ years working with
 
 I build customer-facing banking applications for Emirates NBD in Dubai. I led delivery of a credit card application and built the first working version of a podcast app in three days.
 
-### DaMENSCH · Mar 2023 – Jul 2024
+*React · TypeScript · Redux · XState*
 
-**Senior Full Stack Developer · via TO THE NEW**
+### TO THE NEW Pvt. Ltd. · Oct 2019 – Jul 2024
 
-I built reusable storefront components and Node.js services for a high-traffic e-commerce platform, connecting the shopping experience to GraphQL and REST APIs.
+**Senior Full Stack Developer**
 
-### Hyke · Oct 2019 – Mar 2023
+I built reusable React storefront components and Node.js services for a high-traffic e-commerce platform. I connected the storefront to backend services through GraphQL and REST APIs.
 
-**Senior Frontend Developer · Axiom Distribution Platform**
+*React · TypeScript · Node.js · GraphQL · MongoDB*
 
-I built dashboards for retail distribution, optimized GraphQL queries and helped define frontend standards through design discussions and code reviews.
+### Vinove Software and Services Pvt. Ltd. · Mar 2018 – Sep 2019
 
-### Tekion · Oct 2018 – Sep 2019
+**Senior Software Engineer**
 
-**Senior Software Engineer · Automation Portal**
+As module lead, I worked across the frontend and backend, coordinating changes to the user interface with the services behind it. I monitored every deployment for the module.
 
-I worked with colleagues across engineering and QA to design, build and release features for an enterprise automation portal.
+*Module leadership · Full-stack development · Deployment monitoring*
 
-### Doqumi · Aug 2016 – Mar 2018
+### Deligence Technologies Pvt. Ltd. · Mar 2017 – Mar 2018
+
+**Senior Software Engineer**
+
+I expanded my frontend role to include backend development. I built React and TypeScript interfaces and connected them to Node.js services using GraphQL and MongoDB.
+
+*React · TypeScript · Node.js · GraphQL · MongoDB*
+
+### Deligence Technologies Pvt. Ltd. · Jan 2016 – Mar 2017
 
 **Software Engineer**
 
-I built responsive interfaces with reusable React components and managed shared application state with Redux across browsers.
+I built responsive web pages with HTML, CSS and JavaScript. I created reusable React components and used Redux to keep application state consistent across screens.
+
+*React · Redux · HTML · JavaScript · CSS*
 
 ## Education
 
