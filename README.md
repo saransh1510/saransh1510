@@ -16,6 +16,8 @@ I have 10+ years of experience building web interfaces and 5+ years working with
 - **Backend & data** — Node.js, Express, GraphQL, REST APIs, MongoDB, Redis
 - **Quality & performance** — Jest, unit testing, accessibility, web performance, code review
 - **Build & delivery** — Git, Vite, Webpack, Jenkins, CI/CD, Docker, AWS
+- **AI-assisted development** — Claude (Anthropic), GitHub Copilot, prompt engineering, code generation and review of AI-generated code
+- **Generative AI** — OpenAI API integration and chatbot development. Working knowledge of Azure OpenAI and LangChain. Fundamentals of large language models (LLMs), retrieval-augmented generation (RAG), vector databases and Model Context Protocol (MCP).
 
 ## Major projects
 
@@ -23,9 +25,9 @@ I have 10+ years of experience building web interfaces and 5+ years working with
 
 **2024 – Present** · ValueLabs Consulting · On-site · Dubai, UAE
 
-I build the screens customers use to apply for banking products online. I led delivery of a credit card application, using React and TypeScript for the interface and Redux and XState to manage application data and the steps customers move through.
+I led delivery of a credit card application for Emirates NBD. I build online forms with React and TypeScript, manage application data with Redux and use XState to guide customers through each step. I use Claude to draft code, then review and refine its suggestions for accessibility, performance and component reuse.
 
-*React · TypeScript · Redux · XState*
+*React · TypeScript · Redux · XState · Claude*
 
 ### DaMENSCH — Men’s clothing e-commerce
 
